@@ -306,6 +306,10 @@ This project can be used as a starting point for:
 * [Hugging Face LFM2 Documentation](https://huggingface.co/docs/transformers/main/en/model_doc/lfm2)
 * [Hugging Face Transformers](https://github.com/huggingface/transformers)
 
+## Tutorial
+
+https://softwarejournal.blog/blog/lfm2-350m-local-inference-streaming-flask-api/
+
 ## License
 
 Please refer to the licensing terms of the **LiquidAI/LFM2-350M** model and the individual components used by this repository before redistributing or deploying the model.
